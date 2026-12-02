@@ -33,6 +33,14 @@ copy. To do the latter just do:
                 json-glib-devel libarchive-devel libcurl-devel \
                 libuuid-devel libyaml-devel \
                 meson rpm-devel
+
+On openSUSE:
+
+    zypper install docbook-utils gettext-tools glib2-devel \
+                   gobject-introspection-devel gperf gtk-doc gtk3-devel \
+                   json-glib-devel libarchive-devel libcurl-devel \
+                   libuuid-devel libyaml-devel \
+                   meson rpm-devel
     mkdir build && cd build
     meson .. --prefix=/opt -Dbuilder=false
     ninja
@@ -91,9 +99,17 @@ binary and data files, or you can build a local copy. To do the latter just do:
 
     dnf install docbook-utils gettext-devel glib-devel \
                 gobject-introspection-devel gperf gtk-doc gtk3-devel \
-                libarchive-devel libsoup-devel \
-                libuuid-devel libyaml-devel \
+                json-glib-devel libarchive-devel libsoup-devel \
+                libcurl-devel libuuid-devel libyaml-devel \
                 meson rpm-devel rpm-devel
+
+On openSUSE:
+
+    zypper install docbook-utils gettext-tools glib2-devel \
+                   gobject-introspection-devel gperf gtk-doc gtk3-devel \
+                   json-glib-devel libarchive-devel libsoup-devel \
+                   libcurl-devel libuuid-devel libyaml-devel \
+                   meson rpm-devel
     mkdir build && cd build
     meson .. --prefix=/opt -Dbuilder=true
     ninja
